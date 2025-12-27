@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Data (NO subir cotizaciones)
+data/
+data/*.xlsx
+
+# OS
+.DS_Store
